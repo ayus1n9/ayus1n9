@@ -57,7 +57,7 @@
 
 ## `$ ./contact`
 
-<a href="mailto:singhayush0919@gmail.com">
+<a href="https://ayusingh.pages.dev">
   <img src="./assets/tv-set.svg" alt="Contact Info — Retro CRT TV" width="100%" />
 </a>
 
