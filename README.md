@@ -4,7 +4,13 @@
 
 <br />
 
-<img src="./assets/pixel-room.svg" alt="About Ayush Kumar Singh — Pixel Studio" width="100%" />
+## `$ ./about_me`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pixel-room.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-room-day.svg">
+  <img src="./assets/pixel-room.svg" alt="About Ayush Kumar Singh — Pixel Studio" width="100%" />
+</picture>
 
 <br />
 
