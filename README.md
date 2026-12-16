@@ -49,9 +49,13 @@
 
 <br />
 
+## `$ ./contributions`
+
 <img src="./assets/contrib-shooter.svg" alt="GitHub Contributions Space Shooter" width="100%" />
 
 <br />
+
+## `$ ./contact`
 
 <a href="mailto:singhayush0919@gmail.com">
   <img src="./assets/tv-set.svg" alt="Contact Info — Retro CRT TV" width="100%" />
