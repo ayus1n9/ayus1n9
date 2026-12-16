@@ -14,6 +14,8 @@
 
 <br />
 
+## `$ ./tech_stack`
+
 <img src="./assets/galaxy.svg" alt="Tech Stack & Strongest Skills Galaxy" width="100%" />
 
 <br />
