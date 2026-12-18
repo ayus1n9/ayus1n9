@@ -1,114 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="Ayush Kumar Singh&apos;s year as a cyberpunk neon skyline">
   <style>
-  .neon-halo {
-    animation: neonPulse 3.6s ease-in-out infinite;
-  }
-  .neon-core {
-    animation: neonFlicker 7s steps(1) infinite;
-  }
-  @keyframes neonPulse {
-    0%, 100% { opacity: 0.22; }
-    45% { opacity: 0.95; }
-    55% { opacity: 1; }
-    78% { opacity: 0.35; }
-  }
-  @keyframes neonFlicker {
-    0%, 24%, 26%, 62%, 64%, 66%, 100% { opacity: 1; }
-    25% { opacity: 0.35; }
-    63% { opacity: 0.45; }
-    65% { opacity: 0.25; }
-  }
-  .flick {
-    animation: flick 2.4s steps(1) infinite;
-  }
-  @keyframes flick {
-    50% { opacity: .12; }
-  }
-  .twk {
-    animation: twk 3.6s ease-in-out infinite;
-  }
-  @keyframes twk {
-    0%, 100% { opacity: 0.18; }
-    50% { opacity: 0.95; }
-  }
-  .cloud-r {
-    animation: cloudDrift 40s linear infinite;
-  }
-  @keyframes cloudDrift {
-    from { transform: translateX(0px); }
-    to { transform: translateX(1180px); }
-  }
-  .shoot1 {
-    opacity: 0;
-    animation: shootA 9s linear infinite;
-  }
-  @keyframes shootA {
-    0%, 12% { opacity: 0; transform: translate(110px, 24px); }
-    14% { opacity: 1; transform: translate(130px, 31px); }
-    21% { opacity: 1; transform: translate(340px, 108px); }
-    23%, 100% { opacity: 0; transform: translate(375px, 120px); }
-  }
-  .shoot2 {
-    opacity: 0;
-    animation: shootB 12s linear infinite -4.5s;
-  }
-  @keyframes shootB {
-    0%, 18% { opacity: 0; transform: translate(520px, 16px); }
-    20% { opacity: 1; transform: translate(540px, 23px); }
-    27% { opacity: 1; transform: translate(730px, 92px); }
-    29%, 100% { opacity: 0; transform: translate(760px, 103px); }
-  }
-  .shoot3 {
-    opacity: 0;
-    animation: shootC 15s linear infinite -9s;
-  }
-  @keyframes shootC {
-    0%, 26% { opacity: 0; transform: translate(260px, 40px); }
-    28% { opacity: 1; transform: translate(282px, 48px); }
-    35% { opacity: 1; transform: translate(470px, 116px); }
-    37%, 100% { opacity: 0; transform: translate(500px, 127px); }
-  }
-  /* Timed cyberpunk cars passing time to time */
-  .car-r1 {
-    animation: driveR1 11s linear infinite;
-  }
-  @keyframes driveR1 {
-    0%, 8% { transform: translate(-120px, 406px); opacity: 0; }
-    10% { opacity: 1; }
-    42% { opacity: 1; }
-    46%, 100% { transform: translate(980px, 406px); opacity: 0; }
-  }
-  .car-r2 {
-    animation: driveR2 15s linear infinite -6s;
-  }
-  @keyframes driveR2 {
-    0%, 14% { transform: translate(-120px, 406px); opacity: 0; }
-    16% { opacity: 1; }
-    48% { opacity: 1; }
-    52%, 100% { transform: translate(980px, 406px); opacity: 0; }
-  }
-  .car-l1 {
-    animation: driveL1 13s linear infinite -2s;
-  }
-  @keyframes driveL1 {
-    0%, 10% { transform: translate(960px, 425px); opacity: 0; }
-    12% { opacity: 1; }
-    46% { opacity: 1; }
-    50%, 100% { transform: translate(-140px, 425px); opacity: 0; }
-  }
-  .car-l2 {
-    animation: driveL2 17s linear infinite -10s;
-  }
-  @keyframes driveL2 {
-    0%, 15% { transform: translate(960px, 425px); opacity: 0; }
-    17% { opacity: 1; }
-    49% { opacity: 1; }
-    53%, 100% { transform: translate(-140px, 425px); opacity: 0; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    * { animation: none !important; }
-  }
-</style>
+    .neon-halo{animation:neonPulse 3.6s ease-in-out infinite}
+    .neon-core{animation:neonFlicker 7s steps(1) infinite}
+    @keyframes neonPulse{0%,100%{opacity:.22}45%{opacity:.95}55%{opacity:1}78%{opacity:.35}}
+    @keyframes neonFlicker{0%,24%,26%,62%,64%,66%,100%{opacity:1}25%{opacity:.35}63%{opacity:.45}65%{opacity:.25}}
+    .flick{animation:flick 2.4s steps(1) infinite}@keyframes flick{50%{opacity:.12}}
+    .twk{animation:twk 3.6s ease-in-out infinite}@keyframes twk{0%,100%{opacity:.18}50%{opacity:.95}}
+    .cloud-r{animation:cloudDrift 40s linear infinite}@keyframes cloudDrift{from{transform:translateX(0px)}to{transform:translateX(1180px)}}
+    .shoot1{opacity:0;animation:shootA 9s linear infinite}@keyframes shootA{0%,12%{opacity:0;transform:translate(110px,24px)}14%{opacity:1;transform:translate(130px,31px)}21%{opacity:1;transform:translate(340px,108px)}23%,100%{opacity:0;transform:translate(375px,120px)}}
+    .shoot2{opacity:0;animation:shootB 12s linear infinite -4.5s}@keyframes shootB{0%,18%{opacity:0;transform:translate(520px,16px)}20%{opacity:1;transform:translate(540px,23px)}27%{opacity:1;transform:translate(730px,92px)}29%,100%{opacity:0;transform:translate(760px,103px)}}
+    .shoot3{opacity:0;animation:shootC 15s linear infinite -9s}@keyframes shootC{0%,26%{opacity:0;transform:translate(260px,40px)}28%{opacity:1;transform:translate(282px,48px)}35%{opacity:1;transform:translate(470px,116px)}37%,100%{opacity:0;transform:translate(500px,127px)}}
+    .car-r1{animation:driveR1 11s linear infinite}@keyframes driveR1{0%,8%{transform:translate(-120px,406px);opacity:0}10%{opacity:1}42%{opacity:1}46%,100%{transform:translate(980px,406px);opacity:0}}
+    .car-r2{animation:driveR2 15s linear infinite -6s}@keyframes driveR2{0%,14%{transform:translate(-120px,406px);opacity:0}16%{opacity:1}48%{opacity:1}52%,100%{transform:translate(980px,406px);opacity:0}}
+    .car-l1{animation:driveL1 13s linear infinite -2s}@keyframes driveL1{0%,10%{transform:translate(960px,425px);opacity:0}12%{opacity:1}46%{opacity:1}50%,100%{transform:translate(-140px,425px);opacity:0}}
+    .car-l2{animation:driveL2 17s linear infinite -10s}@keyframes driveL2{0%,15%{transform:translate(960px,425px);opacity:0}17%{opacity:1}49%{opacity:1}53%,100%{transform:translate(-140px,425px);opacity:0}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+    </style>
   <defs>
     <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#050214"/>
@@ -149,17 +56,11 @@
     </mask>
     <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
       <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <filter id="glow-strong" x="-30%" y="-60%" width="160%" height="220%">
       <feGaussianBlur stdDeviation="6.5" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="b"/>
-      </feMerge>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/></feMerge>
     </filter>
     <clipPath id="city">
       <rect width="880" height="460" rx="18"/>
@@ -182,85 +83,60 @@
       <line x1="0" y1="0" x2="64" y2="23" stroke="url(#shoot-grad-pink)" stroke-width="1.8" stroke-linecap="round"/>
       <circle cx="64" cy="23" r="2" fill="#fdf2f8" filter="url(#glow)"/>
     </g>
-
+    
     
     <circle cx="760" cy="78" r="54" fill="#fde68a" opacity="0.06"/>
     <circle cx="760" cy="78" r="38" fill="#fde68a" opacity="0.10"/>
     <circle cx="760" cy="78" r="28" fill="#fde68a" opacity="0.92" mask="url(#moon-mask)"/>
-
+    
     <g class="cloud-r" style="animation-duration:42s;animation-delay:-6s" opacity="0.36"><g transform="translate(-180,56) scale(1.35)"><ellipse cx="46" cy="18" rx="44" ry="11" fill="#3b1764"/><ellipse cx="26" cy="13" rx="22" ry="11" fill="#3b1764"/><ellipse cx="52" cy="10" rx="26" ry="13" fill="#3b1764"/><ellipse cx="74" cy="15" rx="18" ry="9" fill="#3b1764"/></g></g><g class="cloud-r" style="animation-duration:34s;animation-delay:-18s" opacity="0.42"><g transform="translate(-220,128) scale(1.15)"><ellipse cx="46" cy="18" rx="44" ry="11" fill="#2e1065"/><ellipse cx="26" cy="13" rx="22" ry="11" fill="#2e1065"/><ellipse cx="52" cy="10" rx="26" ry="13" fill="#2e1065"/><ellipse cx="74" cy="15" rx="18" ry="9" fill="#2e1065"/></g></g><g class="cloud-r" style="animation-duration:50s;animation-delay:-29s" opacity="0.25"><g transform="translate(-160,198) scale(1.5)"><ellipse cx="46" cy="18" rx="44" ry="11" fill="#4c1d95"/><ellipse cx="26" cy="13" rx="22" ry="11" fill="#4c1d95"/><ellipse cx="52" cy="10" rx="26" ry="13" fill="#4c1d95"/><ellipse cx="74" cy="15" rx="18" ry="9" fill="#4c1d95"/></g></g><g class="cloud-r" style="animation-duration:38s;animation-delay:-24s" opacity="0.32"><g transform="translate(-150,92) scale(0.9)"><ellipse cx="46" cy="18" rx="44" ry="11" fill="#312e81"/><ellipse cx="26" cy="13" rx="22" ry="11" fill="#312e81"/><ellipse cx="52" cy="10" rx="26" ry="13" fill="#312e81"/><ellipse cx="74" cy="15" rx="18" ry="9" fill="#312e81"/></g></g><g class="cloud-r" style="animation-duration:46s;animation-delay:-11s" opacity="0.28"><g transform="translate(-200,224) scale(1.25)"><ellipse cx="46" cy="18" rx="44" ry="11" fill="#3b0764"/><ellipse cx="26" cy="13" rx="22" ry="11" fill="#3b0764"/><ellipse cx="52" cy="10" rx="26" ry="13" fill="#3b0764"/><ellipse cx="74" cy="15" rx="18" ry="9" fill="#3b0764"/></g></g>
-    <g transform="translate(0, -8)"><rect x="20.0" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="36.2" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="40.2" y="394" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="52.3" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="56.3" y="394" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="68.5" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="84.6" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="100.8" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="116.9" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="133.1" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="149.2" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="165.4" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="169.4" y="394" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="181.5" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="185.6" y="394" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="197.7" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="213.8" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="217.9" y="394" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="230.0" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="234.0" y="394" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="246.2" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="262.3" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="278.5" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="294.6" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="310.8" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="326.9" y="381.0" width="14.7" height="29.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="331.0" y="389" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="343.1" y="381.0" width="14.7" height="29.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="359.2" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="363.3" y="394" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="375.4" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="379.4" y="394" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="391.5" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="407.7" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="423.8" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="440.0" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="456.2" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="460.2" y="394" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="472.3" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="476.3" y="394" width="3" height="4" fill="#a855f7" opacity=".8" class="flick"/><rect x="488.5" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="492.5" y="394" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="504.6" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="508.7" y="394" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="520.8" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="524.8" y="394" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="536.9" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="541.0" y="394" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="553.1" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="557.1" y="394" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="569.2" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="573.3" y="394" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="585.4" y="326.0" width="14.7" height="84.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="589.4" y="334" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="589.4" y="347" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="589.4" y="360" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="589.4" y="399" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="601.5" y="291.0" width="14.7" height="119.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="605.6" y="325" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="605.6" y="351" width="3" height="4" fill="#22d3ee" opacity=".8" class="flick"/><rect x="605.6" y="364" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="617.7" y="213.5" width="14.7" height="196.5" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="621.7" y="222" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="621.7" y="287" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="621.7" y="313" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="621.7" y="391" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="633.8" y="328.5" width="14.7" height="81.5" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="637.9" y="337" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="637.9" y="376" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="637.9" y="389" width="3" height="4" fill="#f472b6" opacity=".8" class="flick"/><rect x="637.9" y="402" width="3" height="4" fill="#f472b6" opacity=".8" class="flick"/><rect x="650.0" y="241.0" width="14.7" height="169.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="654.0" y="262" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="654.0" y="275" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="654.0" y="353" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="654.0" y="366" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="666.2" y="346.0" width="14.7" height="64.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="670.2" y="367" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="670.2" y="380" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="670.2" y="393" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="682.3" y="241.0" width="14.7" height="169.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="686.3" y="249" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="686.3" y="301" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="686.3" y="327" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="686.3" y="340" width="3" height="4" fill="#f472b6" opacity=".8" class="flick"/><rect x="686.3" y="366" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="698.5" y="196.0" width="14.7" height="214.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="702.5" y="204" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="702.5" y="230" width="3" height="4" fill="#22d3ee" opacity=".8" class="flick"/><rect x="702.5" y="269" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="702.5" y="295" width="3" height="4" fill="#22d3ee" opacity=".8" class="flick"/><rect x="702.5" y="308" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="702.5" y="321" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="714.6" y="321.0" width="14.7" height="89.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="718.7" y="329" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="718.7" y="355" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="718.7" y="394" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="730.8" y="358.5" width="14.7" height="51.5" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="734.8" y="393" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="746.9" y="363.5" width="14.7" height="46.5" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="751.0" y="398" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="763.1" y="383.5" width="14.7" height="26.5" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="779.2" y="358.5" width="14.7" height="51.5" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="783.3" y="367" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="795.4" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="811.5" y="386.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="815.6" y="394" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="827.7" y="318.5" width="14.7" height="91.5" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="831.7" y="327" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="831.7" y="353" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="831.7" y="366" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="831.7" y="379" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="843.8" y="378.5" width="14.7" height="31.5" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="847.9" y="387" width="3" height="4" fill="#22d3ee" opacity=".8"/></g>
+    <rect x="20.0" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="24.0" y="386" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="36.2" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="52.3" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="68.5" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="72.5" y="386" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="84.6" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="100.8" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="116.9" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="133.1" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="149.2" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="165.4" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="181.5" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="197.7" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="213.8" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="230.0" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="246.1" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="250.1" y="386" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="262.3" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="278.4" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="294.6" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="310.8" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="326.9" y="373.0" width="14.7" height="29.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="330.9" y="381" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="343.1" y="373.0" width="14.7" height="29.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="359.2" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="375.4" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="391.5" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="407.7" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="423.8" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="427.8" y="386" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="440.0" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="456.1" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="472.3" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="488.4" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="504.6" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="520.7" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="536.9" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="540.9" y="386" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="553.0" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="569.2" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="585.4" y="318.0" width="14.7" height="84.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="589.4" y="326" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="589.4" y="352" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="601.5" y="283.0" width="14.7" height="119.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="605.5" y="304" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="605.5" y="356" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="605.5" y="369" width="3" height="4" fill="#22d3ee" opacity=".8" class="flick"/><rect x="617.7" y="205.5" width="14.7" height="196.5" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="621.7" y="226" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="621.7" y="265" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="621.7" y="382" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="633.8" y="320.5" width="14.7" height="81.5" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="637.8" y="367" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="637.8" y="380" width="3" height="4" fill="#f472b6" opacity=".8" class="flick"/><rect x="650.0" y="233.0" width="14.7" height="169.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="654.0" y="319" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="666.1" y="338.0" width="14.7" height="64.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="670.1" y="359" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="670.1" y="372" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="682.3" y="233.0" width="14.7" height="169.0" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="686.3" y="319" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="686.3" y="345" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="686.3" y="358" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="686.3" y="371" width="3" height="4" fill="#f472b6" opacity=".8" class="flick"/><rect x="698.4" y="188.0" width="14.7" height="214.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="702.4" y="209" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="702.4" y="222" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="702.4" y="287" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="702.4" y="365" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="714.6" y="313.0" width="14.7" height="89.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="718.6" y="347" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="730.7" y="350.5" width="14.7" height="51.5" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="734.7" y="358" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="746.9" y="355.5" width="14.7" height="46.5" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="750.9" y="363" width="3" height="4" fill="#22d3ee" opacity=".8" class="flick"/><rect x="750.9" y="376" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="750.9" y="389" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="763.0" y="375.5" width="14.7" height="26.5" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="767.0" y="383" width="3" height="4" fill="#a855f7" opacity=".8"/><rect x="779.2" y="350.5" width="14.7" height="51.5" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="783.2" y="358" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="783.2" y="371" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="783.2" y="384" width="3" height="4" fill="#f472b6" opacity=".8" class="flick"/><rect x="795.3" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="811.5" y="378.0" width="14.7" height="24.0" fill="#140a26" stroke="#a855f7" stroke-opacity=".45"/><rect x="827.6" y="310.5" width="14.7" height="91.5" fill="#140a26" stroke="#f472b6" stroke-opacity=".45"/><rect x="831.6" y="331" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="831.6" y="344" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="831.6" y="383" width="3" height="4" fill="#f472b6" opacity=".8"/><rect x="843.8" y="310.5" width="14.7" height="91.5" fill="#140a26" stroke="#22d3ee" stroke-opacity=".45"/><rect x="847.8" y="318" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="847.8" y="331" width="3" height="4" fill="#22d3ee" opacity=".8"/><rect x="847.8" y="383" width="3" height="4" fill="#22d3ee" opacity=".8"/>
     
     <g id="street-pillars">
       <rect x="230.5" y="348" width="2.5" height="54" fill="#374151" stroke="#6b7280" stroke-width="0.5"/><rect x="237.0" y="348" width="2.5" height="54" fill="#374151" stroke="#6b7280" stroke-width="0.5"/><line x1="235" y1="350" x2="235" y2="396" stroke="#f472b6" stroke-width="1.1" stroke-opacity="0.55"/><line x1="231.5" y1="352" x2="238.5" y2="362" stroke="#4b5563" stroke-width="1.2"/><line x1="238.5" y1="352" x2="231.5" y2="362" stroke="#4b5563" stroke-width="1.2"/><line x1="231.5" y1="366" x2="238.5" y2="376" stroke="#4b5563" stroke-width="1.2"/><line x1="238.5" y1="366" x2="231.5" y2="376" stroke="#4b5563" stroke-width="1.2"/><line x1="231.5" y1="380" x2="238.5" y2="390" stroke="#4b5563" stroke-width="1.2"/><line x1="238.5" y1="380" x2="231.5" y2="390" stroke="#4b5563" stroke-width="1.2"/><line x1="231.5" y1="394" x2="238.5" y2="404" stroke="#4b5563" stroke-width="1.2"/><line x1="238.5" y1="394" x2="231.5" y2="404" stroke="#4b5563" stroke-width="1.2"/><rect x="224" y="395" width="22" height="7" rx="1.5" fill="#1f2937" stroke="#6b7280" stroke-width="1"/><rect x="219" y="400" width="32" height="3.5" rx="1" fill="#111827" stroke="#f472b6" stroke-opacity="0.7" stroke-width="0.8"/>
       <rect x="640.5" y="348" width="2.5" height="54" fill="#374151" stroke="#6b7280" stroke-width="0.5"/><rect x="647.0" y="348" width="2.5" height="54" fill="#374151" stroke="#6b7280" stroke-width="0.5"/><line x1="645" y1="350" x2="645" y2="396" stroke="#f472b6" stroke-width="1.1" stroke-opacity="0.55"/><line x1="641.5" y1="352" x2="648.5" y2="362" stroke="#4b5563" stroke-width="1.2"/><line x1="648.5" y1="352" x2="641.5" y2="362" stroke="#4b5563" stroke-width="1.2"/><line x1="641.5" y1="366" x2="648.5" y2="376" stroke="#4b5563" stroke-width="1.2"/><line x1="648.5" y1="366" x2="641.5" y2="376" stroke="#4b5563" stroke-width="1.2"/><line x1="641.5" y1="380" x2="648.5" y2="390" stroke="#4b5563" stroke-width="1.2"/><line x1="648.5" y1="380" x2="641.5" y2="390" stroke="#4b5563" stroke-width="1.2"/><line x1="641.5" y1="394" x2="648.5" y2="404" stroke="#4b5563" stroke-width="1.2"/><line x1="648.5" y1="394" x2="641.5" y2="404" stroke="#4b5563" stroke-width="1.2"/><rect x="634" y="395" width="22" height="7" rx="1.5" fill="#1f2937" stroke="#6b7280" stroke-width="1"/><rect x="629" y="400" width="32" height="3.5" rx="1" fill="#111827" stroke="#f472b6" stroke-opacity="0.7" stroke-width="0.8"/>
     </g>
-    <!-- Street-level Neon Name Board (y=266..348) -->
     <g id="neon-sign">
-      <!-- Dark opaque backing plate so skyline behind stays clean -->
       <rect x="175" y="266" width="530" height="82" rx="12" fill="#090318" fill-opacity="0.92"/>
-      <!-- Pulsing outer neon halo (glowing less then more) -->
       <g filter="url(#glow-strong)" class="neon-halo">
         <rect x="175" y="266" width="530" height="82" rx="12" fill="none" stroke="#f472b6" stroke-width="5"/>
         <text x="440" y="322.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="44" font-weight="800" fill="none" stroke="#f472b6" stroke-width="3.2" text-anchor="middle">Ayush Kumar Singh</text>
       </g>
-      <!-- Sharp glowing neon tube core with blink/flicker -->
       <g filter="url(#glow)" class="neon-core">
         <rect x="175" y="266" width="530" height="82" rx="12" fill="none" stroke="#f472b6" stroke-width="2.6"/>
         <text x="440" y="322.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="44" font-weight="800" fill="#fdf2f8" fill-opacity="0.16" stroke="#fdf2f8" stroke-width="1.6" text-anchor="middle">Ayush Kumar Singh</text>
       </g>
     </g>
-
     
-    <!-- Cyberpunk Highway -->
+    
     <rect x="0" y="402" width="880" height="40" fill="#070312"/>
     <line x1="0" y1="402" x2="880" y2="402" stroke="#a855f7" stroke-width="1.6" stroke-opacity="0.85"/>
     <line x1="0" y1="422" x2="880" y2="422" stroke="#22d3ee" stroke-width="1" stroke-dasharray="16 14" stroke-opacity="0.38"/>
     <line x1="0" y1="442" x2="880" y2="442" stroke="#4c1d95" stroke-width="1.2" stroke-opacity="0.8"/>
 
-    <!-- Timed Cyberpunk Vehicles -->
     <g class="car-r1" transform="translate(-120, 406)">
-      
-      <!-- Underglow -->
       <ellipse cx="26" cy="14" rx="25" ry="3.5" fill="#22d3ee" opacity="0.45" filter="url(#glow)"/>
-      <!-- Headlight beam -->
       <polygon points="50,6 92,1 92,14 50,11" fill="url(#headlight-r)" opacity="0.55"/>
-      <!-- Tail-light streak -->
       <rect x="-26" y="7" width="26" height="2" rx="1" fill="#f472b6" opacity="0.65"/>
-      <!-- Chassis -->
       <path d="M2,11 L5,5 L16,1 L34,1 L48,6 L51,11 Z" fill="#172554" stroke="#22d3ee" stroke-width="1.1"/>
-      <!-- Cockpit windshield -->
       <polygon points="15,2.5 32,2.5 39,6 13,6" fill="#090d1e" stroke="#22d3ee" stroke-width="0.6" stroke-opacity="0.7"/>
-      <!-- Neon trim & lights -->
       <rect x="48" y="6.5" width="3" height="2.5" rx="0.8" fill="#e0f2fe"/>
       <rect x="1" y="7" width="3" height="2.2" rx="0.8" fill="#f472b6"/>
-      <!-- Wheels -->
       <circle cx="12" cy="12" r="3.4" fill="#090318" stroke="#22d3ee" stroke-width="1.2"/>
       <circle cx="40" cy="12" r="3.4" fill="#090318" stroke="#22d3ee" stroke-width="1.2"/>
-    
     </g>
     <g class="car-r2" transform="translate(-120, 406)">
-      
-      <!-- Underglow -->
       <ellipse cx="26" cy="14" rx="25" ry="3.5" fill="#a855f7" opacity="0.45" filter="url(#glow)"/>
-      <!-- Headlight beam -->
       <polygon points="50,6 92,1 92,14 50,11" fill="url(#headlight-r)" opacity="0.55"/>
-      <!-- Tail-light streak -->
       <rect x="-26" y="7" width="26" height="2" rx="1" fill="#22d3ee" opacity="0.65"/>
-      <!-- Chassis -->
       <path d="M2,11 L5,5 L16,1 L34,1 L48,6 L51,11 Z" fill="#1e1b4b" stroke="#a855f7" stroke-width="1.1"/>
-      <!-- Cockpit windshield -->
       <polygon points="15,2.5 32,2.5 39,6 13,6" fill="#090d1e" stroke="#a855f7" stroke-width="0.6" stroke-opacity="0.7"/>
-      <!-- Neon trim & lights -->
       <rect x="48" y="6.5" width="3" height="2.5" rx="0.8" fill="#e0f2fe"/>
       <rect x="1" y="7" width="3" height="2.2" rx="0.8" fill="#22d3ee"/>
-      <!-- Wheels -->
       <circle cx="12" cy="12" r="3.4" fill="#090318" stroke="#a855f7" stroke-width="1.2"/>
       <circle cx="40" cy="12" r="3.4" fill="#090318" stroke="#a855f7" stroke-width="1.2"/>
-    
     </g>
     <g class="car-l1" transform="translate(960, 426)">
-      
       <ellipse cx="26" cy="14" rx="25" ry="3.5" fill="#f472b6" opacity="0.45" filter="url(#glow)"/>
       <polygon points="2,6 -40,1 -40,14 2,11" fill="url(#headlight-l)" opacity="0.55"/>
       <rect x="52" y="7" width="28" height="2" rx="1" fill="#22d3ee" opacity="0.65"/>
@@ -270,10 +146,8 @@
       <rect x="48" y="7" width="3" height="2.2" rx="0.8" fill="#22d3ee"/>
       <circle cx="12" cy="12" r="3.4" fill="#090318" stroke="#f472b6" stroke-width="1.2"/>
       <circle cx="40" cy="12" r="3.4" fill="#090318" stroke="#f472b6" stroke-width="1.2"/>
-    
     </g>
     <g class="car-l2" transform="translate(960, 426)">
-      
       <ellipse cx="26" cy="14" rx="25" ry="3.5" fill="#38bdf8" opacity="0.45" filter="url(#glow)"/>
       <polygon points="2,6 -40,1 -40,14 2,11" fill="url(#headlight-l)" opacity="0.55"/>
       <rect x="52" y="7" width="28" height="2" rx="1" fill="#f472b6" opacity="0.65"/>
@@ -283,12 +157,10 @@
       <rect x="48" y="7" width="3" height="2.2" rx="0.8" fill="#f472b6"/>
       <circle cx="12" cy="12" r="3.4" fill="#090318" stroke="#38bdf8" stroke-width="1.2"/>
       <circle cx="40" cy="12" r="3.4" fill="#090318" stroke="#38bdf8" stroke-width="1.2"/>
-    
     </g>
 
-    <!-- Bottom HUD Strip -->
     <rect x="0" y="442" width="880" height="18" fill="#04020a"/>
-    <text x="24" y="454" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#c4b5fd">each tower is a week · 454 contributions this year</text>
-
+    <text x="24" y="454" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#c4b5fd">each tower is a week · 478 contributions this year</text>
+    
   </g>
 </svg>
